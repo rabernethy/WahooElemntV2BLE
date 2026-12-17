@@ -7,8 +7,7 @@
 poc_bfile_demo.py — BFILE protocol demo for Wahoo ELEMNT Bolt v2
 
 Demonstrates LIST, READ, and WRITE operations via the zero-auth BLE
-file transfer characteristic (E036). No pairing, no bonding, no
-authentication required — proximity is the only gate.
+file transfer characteristic (E036). 
 
 
 Usage:
